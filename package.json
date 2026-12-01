@@ -1,0 +1,36 @@
+{
+  "name": "antigravity-effort-pill",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Standalone native-styled Thinking Effort quick-switcher pill (Low/Medium/High/XHigh) beside the Model Selector in Google Antigravity Desktop — stays usable even in Knowledge Work (Project 4K) mode.",
+  "main": "index.mjs",
+  "license": "MIT",
+  "author": "YL1N",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/YL1N/antigravity-effort-pill.git"
+  },
+  "homepage": "https://github.com/YL1N/antigravity-effort-pill#readme",
+  "bugs": {
+    "url": "https://github.com/YL1N/antigravity-effort-pill/issues"
+  },
+  "keywords": [
+    "antigravity",
+    "google-antigravity",
+    "thinking-effort",
+    "reasoning-effort",
+    "model-selector",
+    "knowledge-work",
+    "sidecar",
+    "plugin"
+  ],
+  "scripts": {
+    "start": "node index.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "install:plugin": "node install.mjs",
+    "uninstall:plugin": "node install.mjs --uninstall"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  }
+}
